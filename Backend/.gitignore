@@ -1,0 +1,65 @@
+# =========================
+# Maven / Build files
+# =========================
+/target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Spring Boot
+# =========================
+*.jar
+*.war
+*.ear
+
+# =========================
+# IDE files
+# =========================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment & Config
+# =========================
+.env
+application.properties
+application.yml
+
+# If you want to keep template config, use:
+# !application-example.properties
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.swp
+*~
+
+# =========================
+# Node (since you have frontend folder)
+# =========================
+frontend/node_modules/
+frontend/build/
+frontend/.env
